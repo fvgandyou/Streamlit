@@ -24,10 +24,9 @@ Para el desarrollo de este análisis se utilizó el conjunto de datos **`LifeExp
 
 A partir de la exploración estadística y visual de los datos, se destacan los siguientes hallazgos principales:
 
-1. **Correlación fuerte con educación e ingresos:** La escolaridad (`Schooling`) y la composición de ingresos de los recursos (`Income composition of resources`) presentan una correlación positiva altamente significativa con la esperanza de vida, superando incluso el impacto directo de otras variables económicas aisladas.
-2. **Brecha estructural por nivel de desarrollo:** Existe una diferencia marcada y sostenida en la esperanza de vida promedio entre países catalogados como *Desarrollados* frente a aquellos *En vías de desarrollo*, impulsada principalmente por menores tasas de mortalidad adulta e infantil.
-3. **Impacto crítico de la mortalidad adulta y el VIH/SIDA:** Las variables `Adult Mortality` y `HIV/AIDS` muestran las correlaciones negativas más pronunciadas respecto a la longevidad, evidenciando su peso determinante en la reducción de la esperanza de vida en regiones específicas.
-4. **Calidad de datos y valores atípicos:** Se identificaron valores faltantes concentrados en indicadores financieros (`GDP`, `Population`) y registros atípicos en variables como mortalidad infantil y sarampión, los cuales fueron evaluados y documentados manteniendo la trazabilidad de los datos.
+1. **Brecha estructural por nivel de desarrollo:** Existe una diferencia marcada y sostenida en la expectativa de vida promedio entre países catalogados como *Desarrollados* frente a aquellos *En vías de desarrollo*, impulsada principalmente por factores económicos y de salubridad.
+2. **Calidad de datos y valores atípicos:** Se identificaron valores faltantes concentrados en indicadores financieros y registros atípicos en variables de caracter sanitario, los cuales fueron evaluados e interpretados manteniendo la trazabilidad de los datos.
+3. **Interpretabilidad de los datos:** El conjunto de datos representa una buena base para el análisis de la expectativa de vida; sin embargo, la falta de registros en variables importantes de algunos países impide generalizar ciertos resultados a nivel global. Se sugiere cerrar estas brechas complementando el dataset con datos externos verificables.
 
 ---
 
