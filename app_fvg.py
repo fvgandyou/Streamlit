@@ -27,8 +27,8 @@ df = df.dropna(subset=['Life expectancy']) # Elimina los valores nulos que no ti
 # Sidebar - Filtros
 with st.sidebar:
     st.header('Filtros')
-    categ1 = st.multiselect('Selección del país', df['Country'].unique())
-    categ2 = st.multiselect('Selección del año', df['Year'].unique())
+    categ1 = st.multiselect('Selección del país', df['Country'].unique(), default=[])
+    categ2 = st.multiselect('Selección del año', df['Year'].unique(), default=[])
     var_num = st.slider('Selecciona el mínimo de Expectativa de Vida', df['Life expectancy'].min(), df['Life expectancy'].max(), df['Life expectancy'].min())
     df_filtrado = df[(df['Country'].isin(categ1)) & (df['Year'].isin(categ2)) & (df['Life expectancy']>=var_num)]
 
