@@ -52,3 +52,22 @@ venv\Scripts\activate
 python3 -m venv venv
 source venv/bin/activate
 ```
+### 3. Instalar las dependencias necesarias
+Asegúrate de tener instalados los paquetes requeridos para ejecutar el script y las gráficas:
+```bash
+pip install -r requirements.txt
+```
+### 4. Ejecutar la aplicación de Streamlit
+```bash
+py -m streamlit run app_fvg.py
+```
+Una vez ejecutado el comando, la aplicación se abrirá automáticamente en tu navegador predeterminado (generalmente en `http://localhost:8501`)
+
+---
+
+## Información Académica
+- Estudiante: Ferney Velasco Garzón
+- Curso: Programación para el Análisis de Datos
+- Programa: Especialización en Ciencia de Datos y Analítica
+- Universidad: Universidad Nacional Abierta y a Distancia (UNAD)
+- Fecha: Noviembre de 2026
