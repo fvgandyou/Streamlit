@@ -14,9 +14,9 @@ Para el desarrollo de este análisis se utilizó el conjunto de datos **`LifeExp
 
 ### Vista Previa del Dashboard
 
-[![Life-Expect1.png](https://i.postimg.cc/L5NzCPgd/Life-Expect1.png)](https://postimg.cc/MffMXvYt)
+[![Life-Expect1.png](https://i.postimg.cc/QM3Xg2Mm/Life-Expect1.png)](https://postimg.cc/3kt5Ybm0)
 
-[![Life-Expect2.png](https://i.postimg.cc/ZRmpJHr5/Life-Expect2.png)](https://postimg.cc/Tykp9r7z)
+[![Life-Expect2.png](https://i.postimg.cc/bwQPvmRd/Life-Expect2.png)](https://postimg.cc/VJLpGBpc)
 
 ---
 
